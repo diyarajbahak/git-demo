@@ -1,49 +1,105 @@
+
 <!DOCTYPE html>
-<html lang="en">
-
+<html>
 <head>
-  <title>Content-box vs Border-box</title>
-  <style>
-    .content-box-example {
-      box-sizing: content-box;
-      width: 100%;
-      padding: 20px;
-      border: 5px solid red;
-      background-color: lightblue;
-    }
+    <title>My Tech Blog</title>
 
-    .border-box-example {
-      box-sizing: border-box;
-      width: 100%;
-      padding: 20px;
-      border: 5px solid green;
-      background-color: lightyellow;
-    }
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
 
-    .container {
-      width: 300px;
-      border: 2px solid black;
-      margin: 20px;
-      padding: 10px;
-    }
-  </style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        /* Header */
+        header {
+            background-color: #2589df;
+            color: white;
+            text-align: center;
+            padding: 35px;
+            height: 120px;
+            font-size: 24px;
+        }
+
+        /* Navigation */
+        nav {
+            display: flex;
+            background-color: #1765b9;
+            height: 65px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            text-align: center;
+            padding: 20px;
+            flex: 1;
+            border: 1px solid white;
+        }
+
+        /* Main Content */
+        .container {
+            display: flex;
+            height: 495px;
+        }
+
+        .content {
+            width: 70%;
+            padding: 25px 20px;
+            border: 1px solid black;
+        }
+
+        .sidebar {
+            width: 30%;
+            background-color: #e1f1fc;
+            padding: 25px;
+            text-align: center;
+            border: 1px solid black;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #2589df;
+            color: white;
+            text-align: center;
+            height: 118px;
+            padding: 15px;
+        }
+    </style>
 </head>
 
 <body>
-  <div class="container">
-    <h3>Content-Box Example</h3>
-    <div class="content-box-example">
-      This box may overflow the container.
-    </div>
-  </div>
 
-  <div class="container">
-    <h3>Border-Box Example</h3>
-    <div class="border-box-example">
-      This box fits perfectly within the container.
+    <header>
+        My Tech Blog
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Articles</a>
+        <a href="#">Tutorials</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <div class="container">
+
+        <div class="content">
+            Latest Article: Understanding the CSS Box Model
+        </div>
+
+        <div class="sidebar">
+            Recent Posts: Floats, Media Queries
+        </div>
+
     </div>
-  </div>
+
+    <footer>
+        Copyright © 2026 www.mysite.com
+    </footer>
+
 </body>
-
-# git
-# git
+</html>
